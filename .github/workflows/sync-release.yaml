@@ -28,6 +28,12 @@ jobs:
         token: ${{ secrets.SERVICEBOOK_MOBILE_PAT }}
         path: code
         fetch-depth: 0
+    
+    - name: Set up Java
+      uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00
+      with:
+        distribution: 'temurin'
+        java-version: '21'
 
     - name: Get Flutter version
       id: get-flutter-version
