@@ -23,9 +23,9 @@ jobs:
     - name: Clone the servicebook repository
       uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
       with:
-        repository: servicebook-org/servicebook
+        repository: sbms-org/mobile
         ref: ${{ github.event.client_payload.tag_name }}
-        token: ${{ secrets.SERVICEBOOK_PAT }}
+        token: ${{ secrets.SERVICEBOOK_MOBILE_PAT }}
         path: code
         fetch-depth: 0
 
